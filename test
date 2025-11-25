@@ -1,0 +1,51 @@
+{
+  "basics": {
+    "name": "امیرعلی مردانیان",
+    "label": "توسعه‌دهنده فرانت‌اند | React & Next.js",
+    "email": "amiralimardanian@gmail.com",
+    "phone": "+98 9xx xxx xxxx",
+    "location": "تهران، ایران",
+    "website": "https://amiralimardanian.ir",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "amiralimardanian",
+        "url": "https://linkedin.com/in/amiralimardanian"
+      },
+      {
+        "network": "GitHub",
+        "username": "amiralimardanian",
+        "url": "https://github.com/amiralimardanian"
+      }
+    ]
+  },
+  "work": [
+    {
+      "company": "شرکت X",
+      "position": "فرانت‌اند دولوپر",
+      "startDate": "2023-01",
+      "endDate": "حال",
+      "highlights": ["توسعه UI با React", "بهینه‌سازی سرعت سایت"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "دانشگاه Y",
+      "area": "مهندسی کامپیوتر",
+      "studyType": "لیسانس",
+      "startDate": "2019",
+      "endDate": "2023"
+    }
+  ],
+  "skills": [
+    {
+      "name": "React",
+      "level": "پیشرفته"
+    },
+    {
+      "name": "JavaScript",
+      "level": "پیشرفته"
+    }
+    // بقیه مهارت‌ها رو اضافه کن
+  ]
+}
